@@ -1,0 +1,42 @@
+{
+  "projectType": "frontend",
+  "projectName": "Dashi",
+  "projectDescription": "A Next.js + Tauri application for audio transcription using the Groq AI API.",
+  "theme": "palm",
+  "primaryColor": "#7c7c7c",
+  "lightColor": "#070707",
+  "darkColor": "#c4c4c4",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Component Catalog",
+        "pages": ["components/catalog"]
+      },
+      {
+        "group": "Theming & Styling",
+        "pages": ["theming/styling"]
+      },
+      {
+        "group": "Usage Examples",
+        "pages": ["examples/usage"]
+      },
+      {
+        "group": "Props & API Tables",
+        "pages": ["api/props"]
+      },
+      {
+        "group": "Contributing",
+        "pages": ["contributing"]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Audio transcription via Groq API",
+    "Tauri desktop integration",
+    "Next.js frontend with Tailwind CSS"
+  ],
+  "publicApiSurface": [
+    "transcribe (Tauri command)",
+    "process_audio (Tauri command)"
+  ]
+}
